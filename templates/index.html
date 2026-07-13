@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rizikolu Vision V1</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <h1>Rizikolu Vision</h1>
+        <nav>
+          <a href="#">Dashboard</a>
+          <a href="#">Alan Yönetimi</a>
+          <a href="#">Debug</a>
+          <a href="#">Ayarlar</a>
+          <a href="#">Loglar</a>
+        </nav>
+      </aside>
+      <main class="content">
+        <section class="card">
+          <h2>Alan Yönetimi</h2>
+          <form id="area-form" class="area-form">
+            <input id="area-name" placeholder="Alan adı" required />
+            <input id="area-left" type="number" placeholder="Left" required />
+            <input id="area-top" type="number" placeholder="Top" required />
+            <input id="area-width" type="number" placeholder="Width" required />
+            <input id="area-height" type="number" placeholder="Height" required />
+            <button type="submit">Alan Ekle</button>
+            <button id="pick-area" type="button">Alanı Seç (Ekrandan)</button>
+          </form>
+          <div id="areas"></div>
+        </section>
+        <section class="card">
+          <h2>Alan Durumu</h2>
+          <div id="results"></div>
+        </section>
+        <section class="card">
+          <h2>Yapılandırma</h2>
+          <pre id="config"></pre>
+        </section>
+      </main>
+    </div>
+    <div id="screenshot-modal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <canvas id="screenshot-canvas"></canvas>
+        <div class="modal-actions">
+          <button id="modal-cancel">İptal</button>
+        </div>
+      </div>
+    </div>
+    <script src="/static/script.js"></script>
+  </body>
+</html>

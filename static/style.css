@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #f5f5f5;
+}
+
+.area-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.area-form input,
+.area-form button {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #444;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1a1a1a;
+  padding: 20px;
+}
+
+.content {
+  padding: 20px;
+}
+
+.card {
+  background: #222;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.result-item {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-content {
+  background: #111;
+  padding: 12px;
+  border-radius: 6px;
+}
+.modal-actions {
+  margin-top: 8px;
+  text-align: right;
+}
+.modal-content {
+  max-width: 90vw;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+.modal canvas {
+  display: block;
+  border: 1px solid #333;
+  cursor: crosshair;
+}

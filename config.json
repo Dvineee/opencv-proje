@@ -1,0 +1,49 @@
+{
+  "areas": [
+    {
+      "id": "area-1",
+      "name": "Alan 1",
+      "left": 100,
+      "top": 100,
+      "width": 300,
+      "height": 300,
+      "enabled": true
+    },
+    {
+      "id": "area-bdc6a8e5",
+      "name": "Test Alan",
+      "left": 50,
+      "top": 60,
+      "width": 200,
+      "height": 150,
+      "enabled": true
+    },
+    {
+      "id": "area-fe2ba4ef",
+      "name": "",
+      "left": 100,
+      "top": 100,
+      "width": 300,
+      "height": 200,
+      "enabled": true
+    },
+    {
+      "id": "area-cf5809c6",
+      "name": "Oyun Alanı",
+      "left": 208,
+      "top": 208,
+      "width": 415,
+      "height": 415,
+      "enabled": true
+    },
+    {
+      "id": "area-c0a5fa6f",
+      "name": "Oyun Merkezi",
+      "left": 415,
+      "top": 310,
+      "width": 829,
+      "height": 621,
+      "enabled": true
+    }
+  ]
+}
